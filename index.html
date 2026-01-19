@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title -->
+    <title>3D Website</title>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <img class="image-gradient" src="gradient.png" alt="gradient">
+    <div class="layer-blur"></div>
+
+    <!-- Main Layout Container -->
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1 data-aos="fade-down"  data-aos-duration="1500" class="logo">3D WEBSITE</h1>
+
+            <nav>
+                <a data-aos="fade-down"  data-aos-duration="1500"  href="#">Home</a> 
+                <a data-aos="fade-down"  data-aos-duration="2000" href="#">About</a> 
+                <a data-aos="fade-down"  data-aos-duration="2500" href="#">Web Reel</a> 
+                <a data-aos="fade-down"  data-aos-duration="3000" href="#">Contact</a>
+            </nav>
+
+            <button data-aos="fade-down"  data-aos-duration="1500" class="btn-signing">Get in Touch</button>
+        </header>
+
+        <!-- Main Content -->
+        <main>
+            <div class="content" data-aos="fade-up">
+
+                <div  data-aos="fade-zoom-in"
+                      data-aos-easing="ease-in-back"
+                      data-aos-delay="300"
+                      data-aos-offset="0" data-aos-duration="1500" class="tag-box">
+                    <div class="tag">INTRODUCING | WEB</div>
+                </div>
+
+                <h2 data-aos="fade-zoom-in"
+                      data-aos-easing="ease-in-back"
+                      data-aos-delay="300"
+                      data-aos-offset="0" data-aos-duration="2000">Creating Immersive 3D Experiences on the Web</h2>
+
+                <p data-aos="fade-zoom-in"
+                      data-aos-easing="ease-in-back"
+                      data-aos-delay="300"
+                      data-aos-offset="0" data-aos-duration="2500" class="description">
+                    I have a passion for 3D design and visualization, crafting stunning
+                    3D websites that captivate and engage users using modern WebGL
+                    and interactive technologies.
+                </p>
+
+                <div  data-aos="fade-zoom-in"
+                      data-aos-easing="ease-in-back"
+                      data-aos-delay="300"
+                      data-aos-offset="0" data-aos-duration="3000"  class="buttons">
+                    <a href="#" class="btn-get-started">Web Reel &gt;</a>
+                    <a href="#" class="btn-secondary">Learn More &gt;</a>
+                </div>
+
+            </div>
+        </main>
+
+        <!-- 3D Model -->
+        <spline-viewer  data-aos="fade-zoom-in"
+                      data-aos-easing="ease-in-back"
+                      data-aos-delay="300"
+                      data-aos-offset="0" data-aos-duration="3000" 
+            class="robot-3d"
+            url="https://prod.spline.design/o7iHSd2VqAQyrOFn/scene.splinecode">
+        </spline-viewer>
+
+    </div>
+
+    <!-- Scripts (ALWAYS at bottom) -->
+
+    <!-- Spline -->
+    <script type="module"
+        src="https://unpkg.com/@splinetool/viewer@1.12.36/build/spline-viewer.js">
+    </script>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+</body>
+</html>
