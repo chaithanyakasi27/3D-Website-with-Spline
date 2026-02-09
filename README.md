@@ -6,11 +6,11 @@ This project demonstrates how to integrate **interactive 3D content on the web**
 ---
 
 ## 🎥 Demo Video
-
-👉 **Watch the demo:**  
+👉 **YouTube:**  
 [![3D Website Demo](https://img.youtube.com/vi/6Dmhy4kUWec/0.jpg)](https://www.youtube.com/watch?v=6Dmhy4kUWec)
 
-*(GitHub video preview supported)*
+👉 **GitHub Preview:**  
+https://github.com/chaithanyakasi27/3D-Website-with-Spline/blob/main/video/3dwebsite_with_spline.mp4
 
 ---
 
